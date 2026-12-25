@@ -1,11 +1,11 @@
 {
   "webVersion": "0.6.1",
   "bundleUrl": "bundles/v0.6.1.zip",
-  "bundleSha256": "c34335dc4151479a8a8e7d4cebe2bd59af1ab6d8033bb787a329267df83375db",
+  "bundleSha256": "bf571f958afdc1e8433fa97c974195a398fdcd593eecd6261d43a0f786e170db",
   "apkVersion": "0.6.1",
   "apkVersionCode": 7,
   "apkUrl": "apk/koala-quest-0.6.1.apk",
   "apkSha256": "ebe51c47249e97abe6670e4988b23233085b338df80dbf90027bb14891b38509",
   "notes": "Add Voice Speed slider (0.75x-1.25x) to Voice Picker",
-  "publishedAt": "2026-12-25T18:45:00Z"
+  "publishedAt": "2026-12-25T18:46:24Z"
 }
