@@ -1,11 +1,11 @@
 {
-  "webVersion": "0.6.0",
-  "bundleUrl": "bundles/v0.6.0.zip",
-  "bundleSha256": "4d2bb47dcc5294eab87fb164f99369e487496cd656325dc0cfa6ee0f3c5903bc",
-  "apkVersion": "0.6.0",
+  "webVersion": "0.6.1",
+  "bundleUrl": "bundles/v0.6.1.zip",
+  "bundleSha256": "c34335dc4151479a8a8e7d4cebe2bd59af1ab6d8033bb787a329267df83375db",
+  "apkVersion": "0.6.1",
   "apkVersionCode": 7,
-  "apkUrl": "apk/koala-quest-0.6.0.apk",
-  "apkSha256": "deefb734f8a3393c8a37f13575e6e514fe1f1023077346e034c4f37128f58fdf",
-  "notes": "v0.6.0: Double Maths (22 skills), all 3 English modules (18 skills), and 8-voice KittenTTS selector",
-  "publishedAt": "2026-12-25T12:50:11Z"
+  "apkUrl": "apk/koala-quest-0.6.1.apk",
+  "apkSha256": "ebe51c47249e97abe6670e4988b23233085b338df80dbf90027bb14891b38509",
+  "notes": "Add Voice Speed slider (0.75x-1.25x) to Voice Picker",
+  "publishedAt": "2026-12-25T18:45:00Z"
 }
