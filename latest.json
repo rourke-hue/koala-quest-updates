@@ -1,0 +1,11 @@
+{
+  "webVersion": "0.1.0",
+  "bundleUrl": "bundles/v0.1.0.zip",
+  "bundleSha256": "4d11da3ed4cfd435bf450ed4205729f1f01778178e1c8d9777f10534ff7002f4",
+  "apkVersion": "0.1.0",
+  "apkVersionCode": 1,
+  "apkUrl": "apk/koala-quest-0.1.0.apk",
+  "apkSha256": "1e0f8d9b82920ca8c918120dc17c2e866271c21afe77af821ca2c6a06ec766cc",
+  "notes": "Initial v1 release",
+  "publishedAt": "2026-12-25T10:51:13Z"
+}
