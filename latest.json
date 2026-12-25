@@ -1,11 +1,11 @@
 {
-  "webVersion": "0.2.0",
-  "bundleUrl": "bundles/v0.2.0.zip",
-  "bundleSha256": "2868ef182308cfd37e29a884475b3220341046361181e9a741efa9f875cb3963",
-  "apkVersion": "0.2.0",
-  "apkVersionCode": 2,
-  "apkUrl": "apk/koala-quest-0.2.0.apk",
-  "apkSha256": "84fd45ce3063df5efbf8ed7669345e2c334f136c3fedc232e377219cb19cbbc4",
-  "notes": "Audit fixes across all 3 maths modules + native en-AU Read Aloud",
-  "publishedAt": "2026-12-25T11:11:39Z"
+  "webVersion": "0.3.0",
+  "bundleUrl": "bundles/v0.3.0.zip",
+  "bundleSha256": "f03b72066b4bc3a49bb0a8a9428042625c7c4d8fcbceaf35442be8e4c53dde4d",
+  "apkVersion": "0.3.0",
+  "apkVersionCode": 3,
+  "apkUrl": "apk/koala-quest-0.3.0.apk",
+  "apkSha256": "9dd66d511b552fdf74552c565c71d8daf40bf1c1a387808f299baaf9da5275aa",
+  "notes": "Upgrade Read Aloud to offline Sherpa-ONNX Cori neural voice",
+  "publishedAt": "2026-12-25T11:24:21Z"
 }
