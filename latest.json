@@ -1,11 +1,11 @@
 {
-  "webVersion": "0.5.1",
-  "bundleUrl": "bundles/v0.5.1.zip",
-  "bundleSha256": "bd237c8bff6c7f0edc62693c8b16e0b1acc2588cbf5055dfad6ee67ed8bc3a94",
-  "apkVersion": "0.5.1",
-  "apkVersionCode": 6,
-  "apkUrl": "apk/koala-quest-0.5.1.apk",
-  "apkSha256": "0e702d9e8ec4131a4dcbab5cab97fe83270ff1e73868e6f0688f20492c7b3c44",
-  "notes": "Fix launch crash: use KittenTTS v0.2 fp16 compatible with Sherpa-ONNX v1.12.40",
-  "publishedAt": "2026-12-25T12:18:44Z"
+  "webVersion": "0.6.0",
+  "bundleUrl": "bundles/v0.6.0.zip",
+  "bundleSha256": "4d2bb47dcc5294eab87fb164f99369e487496cd656325dc0cfa6ee0f3c5903bc",
+  "apkVersion": "0.6.0",
+  "apkVersionCode": 7,
+  "apkUrl": "apk/koala-quest-0.6.0.apk",
+  "apkSha256": "deefb734f8a3393c8a37f13575e6e514fe1f1023077346e034c4f37128f58fdf",
+  "notes": "v0.6.0: Double Maths (22 skills), all 3 English modules (18 skills), and 8-voice KittenTTS selector",
+  "publishedAt": "2026-12-25T12:50:11Z"
 }
