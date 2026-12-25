@@ -1,11 +1,11 @@
 {
-  "webVersion": "0.4.0",
-  "bundleUrl": "bundles/v0.4.0.zip",
-  "bundleSha256": "08e8fe36bb74eb558151fdfce527d7d4852cd7a81d02baae440dc8518346e0e8",
-  "apkVersion": "0.4.0",
-  "apkVersionCode": 4,
-  "apkUrl": "apk/koala-quest-0.4.0.apk",
-  "apkSha256": "db98c18671ba54f41c0d0487cefdb474eb61a685fa3f5411f1cc9f4930ff6a5a",
-  "notes": "Upgrade to KittenTTS v0.8 neural voice and fix startup fallback",
-  "publishedAt": "2026-12-25T11:56:14Z"
+  "webVersion": "0.5.0",
+  "bundleUrl": "bundles/v0.5.0.zip",
+  "bundleSha256": "90be2ec2dd75f1948fd9e2ed0c3e9d718b96214e59e9c9c0cb8e28291365b164",
+  "apkVersion": "0.5.0",
+  "apkVersionCode": 5,
+  "apkUrl": "apk/koala-quest-0.5.0.apk",
+  "apkSha256": "0a7c8e9355d88f17e3885aa22b2edc77f9f0ecf790894835a0fbf17ae6eb8fe0",
+  "notes": "Fix KittenTTS phonemization via Sherpa-ONNX v1.12.40 + startup self-test and voice status pill",
+  "publishedAt": "2026-12-25T12:11:32Z"
 }
