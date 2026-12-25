@@ -1,11 +1,11 @@
 {
-  "webVersion": "0.7.0",
-  "bundleUrl": "bundles/v0.7.0.zip",
-  "bundleSha256": "d8239e6f4f3c919ad6e84cdb47f8d08e8280a5febca2ed6d763df68bd05d71ab",
+  "webVersion": "0.8.0",
+  "bundleUrl": "bundles/v0.8.0.zip",
+  "bundleSha256": "856acac81aaf318d8a1d2745c58c2023ea7e6857291896695e55b7e57f22fbc5",
   "apkVersion": "0.6.1",
   "apkVersionCode": 7,
   "apkUrl": "apk/koala-quest-0.6.1.apk",
   "apkSha256": "ebe51c47249e97abe6670e4988b23233085b338df80dbf90027bb14891b38509",
-  "notes": "v0.7.0: Aussie Science (4 skills), Reading Mini-Stories (2 skills), Weekly School Words, Australian Map & Compass (2 skills), and 3-Scene Aussie World (28 stickers)",
-  "publishedAt": "2026-12-25T19:08:59Z"
+  "notes": "v0.8.0: Multi-Profile Switcher + Pre-Primary Foundation curriculum (13 audio-first skills across Maths, Phonics & Explore)",
+  "publishedAt": "2026-12-25T19:55:58Z"
 }
